@@ -265,6 +265,7 @@ bench-stb:
 #	@./bench-stb.exe 300 $(LOG)	# Result is incorrect, so it is not run
 
 bench-opencstl:
+	@cd .. && make external/OpenCSTL
 	$(CC) $(CFLAGS) $(XCFLAGS) $(CPPFLAGS) -I ../external/OpenCSTL bench-opencstl.c common.c -o bench-opencstl.exe
 	@./bench-opencstl.exe 100 $(LOG)
 	@./bench-opencstl.exe 110 $(LOG)
