@@ -232,7 +232,7 @@ array-str-opencstl.exe: array-str/array-opencstl.c external/OpenCSTL
 	$(CC) $(CFLAGS) -Iexternal/OpenCSTL/ $< -o $@ $(LDFLAGS)
 
 array-mpz-opencstl.exe: array-mpz/array-opencstl.c external/OpenCSTL
-	$(CC) $(CFLAGS) -Iexternal/OpenCSTL/ $< -o $@ -lgmp $(LDFLAGS)
+	$(CC) $(CFLAGS) -iquote external/OpenCSTL/ $< -o $@ $(LDFLAGS)
 
 ###########################################################
 # 		Build example for Unordered map
